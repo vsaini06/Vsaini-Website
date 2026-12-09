@@ -6,7 +6,7 @@ import { Reveal } from "@/components/Reveal";
 export default function ResumePage() {
   return (
     <div className="space-y-8">
-      <SectionTitle title="Resume" subtitle="Experience and selected work, aligned with the uploaded October 2026 resume." />
+      <SectionTitle title="Resume" subtitle="Professional experience, skills, education and independent projects." />
 
       <Reveal>
         <Card>
@@ -31,7 +31,7 @@ export default function ResumePage() {
               <div className="flex flex-wrap gap-3">
                 <Link className="font-mono text-green-300 hover:underline" href={site.links.github}>GitHub →</Link>
                 <Link className="font-mono text-cyan-300 hover:underline" href={site.links.linkedin}>LinkedIn →</Link>
-                <Link className="font-mono text-neutral-200 hover:underline" href="/resume.pdf">PDF →</Link>
+                <Link className="font-mono text-neutral-200 hover:underline" href={site.links.resume}>PDF →</Link>
               </div>
             </div>
           </div>
@@ -59,7 +59,7 @@ export default function ResumePage() {
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between">
                   <div>
                     <div className="font-semibold">{e.role}</div>
-                    <div className="text-sm text-neutral-300">{e.company}</div>
+                    <div className="text-sm text-neutral-300">{e.company} | {e.location}</div>
                   </div>
                   <div className="font-mono text-xs text-neutral-400">{e.when}</div>
                 </div>
@@ -78,7 +78,7 @@ export default function ResumePage() {
         <Card>
           <h3 className="text-lg font-semibold">Projects</h3>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
-            {projects.filter((p) => ["homhive", "secrag-pro"].includes(p.slug)).map((p) => (
+            {projects.map((p) => (
               <div key={p.slug} className="rounded-xl border border-neutral-800 bg-neutral-950/50 p-4">
                 <div className="flex items-start justify-between gap-3">
                   <div>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, projects, certifications, education } from "@/lib/content";
+import { site, projects, certifications, education, impact, experience } from "@/lib/content";
 import { Card, Pill } from "@/components/ui";
 import { Reveal } from "@/components/Reveal";
 import { GlitchText } from "@/components/GlitchText";
@@ -35,6 +35,35 @@ export default function Home() {
             </Link>
           </div>
         </section>
+      </Reveal>
+
+      <Reveal>
+        <section aria-label="Professional impact" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {impact.map((item) => (
+            <Card key={item.label}>
+              <div className="text-2xl font-semibold text-cyan-300">{item.value}</div>
+              <p className="mt-2 text-sm text-neutral-300">{item.label}</p>
+            </Card>
+          ))}
+        </section>
+      </Reveal>
+
+      <Reveal>
+        <Card>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-lg font-semibold">Professional Experience</h2>
+            <Link href="/resume" className="font-mono text-sm text-cyan-300 hover:underline">Full experience →</Link>
+          </div>
+          <div className="mt-4 grid gap-4 md:grid-cols-3">
+            {experience.map((item) => (
+              <div key={item.company} className="rounded-xl border border-neutral-800 bg-neutral-950/50 p-4">
+                <h3 className="font-semibold">{item.company}</h3>
+                <p className="mt-1 text-sm text-neutral-200">{item.role}</p>
+                <p className="mt-2 font-mono text-xs text-neutral-400">{item.when}</p>
+              </div>
+            ))}
+          </div>
+        </Card>
       </Reveal>
 
       <Reveal>

@@ -5,7 +5,7 @@ import { Card, Pill, SectionTitle } from "@/components/ui";
 export default function AboutPage() {
   return (
     <div className="space-y-8">
-      <SectionTitle title="About" subtitle="AI Engineer | Software Engineer" />
+      <SectionTitle title="About" subtitle="AI/ML Engineer | Generative AI and MLOps" />
 
       <Card>
         <p className="text-neutral-200">

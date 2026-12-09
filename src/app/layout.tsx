@@ -8,7 +8,7 @@ import { EffectsLayer } from "@/components/effects/EffectsLayer";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vaibhavsaini-portfolio.vercel.app"),
-  title: "Vaibhav Saini · AI & Software Engineer",
+  title: "Vaibhav Saini | AI/ML Engineer",
   description: site.subheadline,
   keywords: site.keywords,
   applicationName: `${site.name} Portfolio`,
@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <CyberTransition>{children}</CyberTransition>
 
           <footer className="mt-14 border-t border-neutral-800 pt-8 font-mono text-xs text-neutral-500">
-            © {new Date().getFullYear()} {site.name} • Software & AI Dev
+            © {new Date().getFullYear()} {site.name} • AI/ML Engineering
           </footer>
         </main>
 

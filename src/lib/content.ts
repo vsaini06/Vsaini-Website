@@ -1,25 +1,32 @@
 export const site = {
   name: "Vaibhav Saini",
-  headline: "Software Engineer | Applied AI and Backend Systems",
+  headline: "AI/ML Engineer | Generative AI | LLMs | Agentic AI | MLOps",
   subheadline:
-    "M.S. in Information Technology, Arizona State University | AI Engineering, Backend Development and Full Stack Systems",
-  location: "Sunnyvale, California",
+    "Building and deploying machine learning and generative AI systems, from hybrid retrieval and multi-agent workflows to scalable model serving and evaluation.",
+  location: "Sunnyvale, California (Open to Relocate)",
   email: "vsaini0601@gmail.com",
-  phone: "+1(623)261-0432",
+  phone: "+1 623 261 0432",
   links: {
     linkedin: "https://www.linkedin.com/in/vaibhav-saini-050b30324/",
     github: "https://github.com/vsaini06",
     resume: "/resume.pdf",
   },
   keywords: [
-    "Python", "FastAPI", "TypeScript", "React", "Next.js", "C#", "ASP.NET Core",
-    "Agentic AI", "Multimodal AI", "RAG", "Hybrid Retrieval", "LLM Routing", "Model Evaluation",
-    "PostgreSQL", "Docker", "AWS", "Azure", "Redis", "Observability", "RBAC",
+    "Python", "PyTorch", "Hugging Face", "LangGraph", "LangChain", "RAG", "MCP", "vLLM",
+    "Agentic AI", "LLM Fine-Tuning", "LoRA", "QLoRA", "DPO", "LLM Evaluation",
+    "FastAPI", "Kubernetes", "Docker", "MLflow", "AWS", "Azure OpenAI", "Google Vertex AI",
   ],
 };
 
 export const summary =
-  "I am a software engineer with experience building backend services, AI applications, and full stack products. My recent work includes retrieval systems that verify their sources, model routing that reduces inference costs, and household intelligence software that turns visual observations into useful actions. I work primarily with Python, FastAPI, TypeScript, and cloud infrastructure, and I bring a security focused perspective from my master’s degree at Arizona State University.";
+  "I am an AI/ML Engineer with 3+ years of experience building and deploying machine learning and generative AI systems across enterprise LLM data infrastructure and analytics consulting at Scale AI, Fractal Analytics and Hexaware Technologies. I work with Python, PyTorch and Hugging Face to build hybrid RAG pipelines, agentic workflows with LangGraph and LangChain, MCP tool calling, and LLM fine-tuning using LoRA, QLoRA and DPO. My experience also includes NLP, demand forecasting and computer vision, and deploying models with FastAPI, Docker, Kubernetes, vLLM and MLflow on AWS, Azure OpenAI and Google Vertex AI.";
+
+export const impact = [
+  { value: "1M+", label: "Daily inference requests supported" },
+  { value: "~40%", label: "Lower LLM serving cost" },
+  { value: "~35%", label: "Less manual triage effort" },
+  { value: "~25%", label: "Higher RAG answer relevance" },
+];
 
 export type Project = {
   slug: string;
@@ -277,30 +284,149 @@ export const education = [
 ];
 
 export const certifications = [
-  "AWS Certified Cloud Practitioner: Amazon Web Services (July 2025)",
+  "Machine Learning Specialization: DeepLearning.AI (2026)",
+  "Generative AI and LLMs: DeepLearning.AI (2026)",
   "AWS Academy Cloud Architect and Solutions Engineer: Amazon Web Services (2025)",
-  "Machine Learning Specialization: DeepLearning.AI (January 2026)",
-  "Generative AI with LLMs: DeepLearning.AI (February 2026)",
+  "AWS Certified Cloud Practitioner: Amazon Web Services (2025)"
 ];
 
 export const experience = [
   {
-    role: "Software Engineer",
-    company: "Badoliasoft",
-    when: "June 2023 - July 2024",
-    bullets: [
-      "Implemented JWT authentication with HMAC-SHA512, three-tier RBAC, token blacklisting and IP-based rate limiting for a fintech platform supporting 100+ users, with zero reported unauthorized access incidents after deployment.",
-      "Built real-time SignalR workflows with RabbitMQ fanout messaging; integrated Azure Blob Storage and CDN, reducing average file-delivery latency by 40%.",
-      "Added Redis distributed caching, structured logging and global exception handling, reducing database load by 35%.",
-      "Contributed to an Angular + .NET 8 full-stack application spanning 200+ C# files and 10 REST controllers.",
-      "Owned authentication, messaging, caching and reliability features as part of a small team delivering a greenfield fintech platform.",
-    ],
+    "role": "AI/ML Engineer",
+    "company": "Scale AI",
+    "location": "United States",
+    "when": "August 2026 - Present",
+    "bullets": [
+      "Architected a multi-agent LangGraph workflow with MCP tool calling to route, review and triage annotation tasks for 30+ enterprise data-operations teams. Chose stateful graphs over a single ReAct loop for recoverable long-running jobs, cutting manual triage effort by ~35%.",
+      "Built a RAG assistant over 2M+ project guidelines, rubrics and SOPs using LlamaIndex ingestion, BM25 and dense retrieval with pgvector and Pinecone, and cross-encoder re-ranking, improving answer relevance by ~25% over keyword search.",
+      "Designed an automated LLM evaluation harness using LLM-as-Judge, RAGAS faithfulness metrics and golden test sets to benchmark GPT-4o, Claude, Llama and Gemini via Vertex AI, with regression gates in GitHub Actions.",
+      "Fine-tuned Llama models with LoRA, QLoRA and DPO on curated RLHF preference data using PyTorch and Hugging Face Transformers, matching GPT-4o quality on domain extraction and text classification tasks. Used QLoRA to fit training on single-node GPUs.",
+      "Deployed fine-tuned open-weight models on vLLM behind FastAPI REST microservices in Docker and Kubernetes. Continuous batching, quantization and horizontal autoscaling sustained 1M+ daily inference requests at ~40% lower cost than equivalent hosted API calls."
+    ]
   },
+  {
+    "role": "Machine Learning Engineer",
+    "company": "Fractal Analytics",
+    "location": "India",
+    "when": "September 2022 - July 2024",
+    "bullets": [
+      "Owned demand forecasting for Fortune 500 CPG and retail clients across 8K+ SKUs using XGBoost and LSTM models with sales, promotion and pricing features. Used explainable gradient boosting for sparse SKUs, cutting forecast error by 18%.",
+      "Shipped a GenAI knowledge-assistant chatbot in 2023 for an insurance client using Azure OpenAI (GPT-3.5/GPT-4), LangChain and FAISS retrieval over 50K+ policy and claims documents. Prompt engineering and citation checks reduced agent lookup time by ~30% in an A/B test pilot.",
+      "Developed BERT-based text classification and NER pipelines with Hugging Face Transformers to route customer emails and extract account, product and transaction fields across 12 languages for a banking client, removing ~20% of manual case-handling steps.",
+      "Productionized client models on AWS SageMaker with Docker, an MLflow registry and GitHub Actions CI/CD. Traced LLM prompts and chains in LangSmith and Langfuse, shortening release cycles from ~3 weeks to 4 days.",
+      "Implemented guardrails and PII redaction using NER-based masking, prompt-injection filters and toxicity checks for an insurance chatbot and AWS Bedrock banking document-summarization pilot, clearing client privacy and compliance reviews."
+    ]
+  },
+  {
+    "role": "Junior Machine Learning Engineer",
+    "company": "Hexaware Technologies",
+    "location": "India",
+    "when": "March 2021 - August 2022",
+    "bullets": [
+      "Trained scikit-learn logistic regression and random forest models for claims-fraud and policy-lapse scoring on 1M+ insurance records. Used Pandas and NumPy for statistical analysis and feature selection, improving fraud-flag precision by 12% over the rules-based baseline.",
+      "Engineered an OCR document-intake pipeline with OpenCV image processing and a TensorFlow/Keras CNN classifier to sort scanned claim forms, invoices and medical bills into 15+ categories, reducing manual indexing effort by ~40%.",
+      "Prototyped a vehicle-damage detection model using YOLO and OpenCV, training on 10K+ annotated claim photos to tag dents, scratches and glass damage for pre-filled repair estimates.",
+      "Authored SQL and PySpark jobs over PostgreSQL claims tables, scheduled in Apache Airflow, to assemble training datasets and feed Power BI performance dashboards with drift detection checks."
+    ]
+  }
 ];
 
 export const skills = {
-  "Languages & Frameworks": ["Python", "C#", "Java", "TypeScript", "JavaScript", "SQL", "FastAPI", "ASP.NET Core", "Next.js", "React", "Angular", "Node.js", "REST APIs", "GraphQL"],
-  "AI & ML": ["Generative AI", "Agentic AI", "Multimodal AI", "LLMs", "RAG", "LLM Routing", "BM25", "Dense Retrieval", "Reciprocal Rank Fusion", "Cross-Encoder Reranking", "LLM-as-Judge", "Model Evaluation", "NVIDIA Nemotron", "Nebius AI", "Tavily", "Ollama"],
-  "Cloud, Data & Infrastructure": ["AWS", "Azure", "PostgreSQL", "AWS RDS", "SQLAlchemy", "Alembic", "Redis", "Docker", "Railway", "Vercel", "RabbitMQ", "SignalR"],
-  "Engineering & Security": ["Distributed Systems", "API Design", "Object-Oriented Design", "Data Structures & Algorithms", "JWT", "RBAC", "Testing", "Debugging", "Observability", "Structured Logging", "CI/CD", "Git", "GitHub"],
+  "Generative AI & LLMs": [
+    "GPT-4o",
+    "Claude",
+    "Gemini",
+    "Llama",
+    "LangGraph",
+    "LangChain",
+    "Multi-Agent Systems",
+    "Tool Calling",
+    "MCP",
+    "RAG",
+    "LlamaIndex",
+    "Hybrid Search",
+    "BM25",
+    "Re-ranking",
+    "Embeddings",
+    "pgvector",
+    "Pinecone",
+    "FAISS",
+    "Prompt Engineering",
+    "LoRA",
+    "QLoRA",
+    "DPO",
+    "RLHF",
+    "LLM-as-Judge",
+    "RAGAS",
+    "Guardrails",
+    "PII Redaction",
+    "Conversational AI"
+  ],
+  "Machine Learning, Deep Learning & Computer Vision": [
+    "Python",
+    "PyTorch",
+    "TensorFlow/Keras",
+    "scikit-learn",
+    "XGBoost",
+    "Hugging Face",
+    "CNN",
+    "LSTM",
+    "Transformers",
+    "BERT",
+    "NER",
+    "Text Classification",
+    "OpenCV",
+    "YOLO",
+    "OCR",
+    "Image Processing",
+    "Feature Engineering",
+    "Statistical Analysis",
+    "A/B Testing",
+    "Pandas",
+    "NumPy"
+  ],
+  "Cloud AI, MLOps & Deployment": [
+    "AWS SageMaker",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Google Vertex AI",
+    "Docker",
+    "Kubernetes",
+    "FastAPI",
+    "REST APIs",
+    "vLLM",
+    "MLflow",
+    "CI/CD",
+    "GitHub Actions",
+    "Model Monitoring",
+    "Drift Detection",
+    "LangSmith",
+    "Langfuse"
+  ],
+  "Data Engineering & Analytics": [
+    "SQL",
+    "PostgreSQL",
+    "Apache Spark (PySpark)",
+    "Apache Airflow",
+    "Power BI",
+    "Git"
+  ],
+  "Additional Project Technologies": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "SQLAlchemy",
+    "Alembic",
+    "ChromaDB",
+    "Sentence-Transformers",
+    "Ollama",
+    "NVIDIA Nemotron",
+    "Nebius AI",
+    "Tavily",
+    "SQLite",
+    "Streamlit",
+    "Vercel",
+    "Railway",
+    "pytest"
+  ]
 };
